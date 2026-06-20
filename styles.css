@@ -1,0 +1,95 @@
+body{
+	text-align: center;
+	font-family: "Happy Monkey", cursive;
+	color: white;
+	background: #2774ae;  /* fallback for old browsers */
+	background: -webkit-linear-gradient(to top, #002E5D, #002E5D, #2774ae);  /* Chrome 10-25, Safari 5.1-6 */
+	background: linear-gradient(to top, #002E5D, #002E5D, #2774ae); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+	
+#img{
+	
+	width: 250px;
+	height:230px;
+	border-radius:50%;
+	border:5px solid #EFB0C9;
+
+}
+h1,h2,h3,h4,p{
+	text-shadow:0px 0px 1px black;
+}
+
+
+#header{
+	display: flex;
+	flex-direction: column;
+	justify-content: start;
+	align-items: center;
+	padding:10px;
+}
+#line1{
+	padding:10px;
+	border-radius:5px;
+	margin-bottom: 15px;
+	margin-top:10px;
+	background:#EFB0C9;
+
+}
+#line2{
+	margin-top:0;
+	padding:10px;
+	border-radius:5px;
+	background:#EFB0C9;
+}
+.gcover{
+    width: 400px;
+    height: 400px;
+    border: 8px solid #E8C37D;
+    border-radius: 10px;
+    background-image: url("giftcover.jpg");
+    background-size:cover;
+    display:block;
+    margin-left: auto;
+    margin-right:auto;
+
+}
+.happy{
+    margin: 15px 20px;
+    
+}
+.hover{
+    margin: 15px 20px;
+}
+.gcover:hover{
+	background-image: url("happy.gif");
+}
+
+#gcover2:hover{
+	background-image: url("duck.webp");
+}
+
+#gcover3:hover{
+	background-image: url("genius.webp");
+}
+
+#gcover4:hover{
+	background-image: url("badass.webp");
+}
+#gcover5:hover{
+	background-image: url("cheers.webp");
+}
+#gcover5{
+	height:200px;
+}
+.footer{
+	display:flex;
+	flex-direction: column;
+	color: white;
+	font-family: "Happy Monkey", cursive;
+
+
+}
+.anchor{
+	color:white;
+}
+
